@@ -3,7 +3,7 @@
 
 package:
   name: r-projpred
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 12329d811620edc46f838740308c4933f74c3119cb6559da0461e3722539fc04
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
